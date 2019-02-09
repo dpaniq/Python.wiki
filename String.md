@@ -1,16 +1,20 @@
 `s = 'STRING123$#*'`
 
-|Function or Method    | String	               |
-|:-------------------: | :-------------------- |
-| s	               |     |
-| s	               |     |
-| s	               |     |
+| Methods	               	                           | String	               |
+|:-------------------------------------------------------: | :-------------------- |
+| `s = 'str'` <br>  `s = "str"` <br> `s = '''str'''`<br>   | `Single quotes - '` <br>  `Double quotes - "` <br> `Triple quotes - ''' or """ - multiline `<br>
+| s	                                                   |     |
+| s	                                                   |     |
+| s	                                                   |     |
 ки
 
 Функция или метод
 Назначение
 S = 'str'; S = "str"; S = '''str'''; S = """str"""
 Литералы строк
+
+***
+
 S = "s\np\ta\nbbb"
 Экранированные последовательности
 S = r"C:\temp\new"

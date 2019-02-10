@@ -1,6 +1,6 @@
 | **Methods of string**	               	                           | String	               |
 |:-------------------------------------------------------: | :-------------------- |
-| `s = 'string'` <br>  `s = "string"` <br> `s = '''string'''`<br>   | `Single quotes - '` <br>  `Double quotes - "` <br> `Triple quotes - ''' or """ - multiline `<br> |
+| `s = 'string'` <br>  `s = "string"` <br> `s = '''string'''`<br>   | Single quotes - ' <br>  Double quotes - " <br> Triple quotes - ''' or """ - multiline <br> |
 | `capitalize()	` | Converts first character to Capital Letter | 
 | `center()	    ` | Pads string with specified character |
 | `casefold()	  ` | converts to casefolded strings |
